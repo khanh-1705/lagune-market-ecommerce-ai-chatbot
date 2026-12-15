@@ -1,2 +1,4 @@
-google-genai
 pandas
+python-dotenv
+google-genai
+gradio
